@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-03T20:37:02Z",
+  "generated": "2026-12-05T02:32:24Z",
   "vod": [
     {
       "url": "https://gitee.com/xiao72009/tvappconfig/raw/master/mirror/vod/hkuc.json",
@@ -15,26 +15,26 @@
       "checked": true
     },
     {
-      "url": "https://gitee.com/xiao72009/tvappconfig/raw/master/mirror/vod/found-thqprivaterepo-tvbox-dc-mybox-pure-json.json",
-      "name": "发现：thqPrivateRepo/tvbox-dc/mybox-pure.json",
-      "plugin": false,
-      "checked": true
-    },
-    {
       "url": "https://gitee.com/xiao72009/tvappconfig/raw/master/mirror/vod/found-howkongfish-tvbox-json-merged-json.json",
       "name": "发现：HowKongFish/tvbox-json/merged.json",
       "plugin": false,
       "checked": true
     },
     {
-      "url": "https://gitee.com/xiao72009/tvappconfig/raw/master/mirror/vod/found-neilkingmax-tvbox-config-tvbox-json.json",
-      "name": "发现：neilkingmax/tvbox-config/tvbox.json",
+      "url": "https://gitee.com/xiao72009/tvappconfig/raw/master/mirror/vod/found-thqprivaterepo-tvbox-dc-mybox-pure-json.json",
+      "name": "发现：thqPrivateRepo/tvbox-dc/mybox-pure.json",
       "plugin": false,
       "checked": true
     },
     {
       "url": "https://gitee.com/xiao72009/tvappconfig/raw/master/mirror/vod/found-huangweiping6666-tvbox-top100-top100-json.json",
       "name": "发现：huangweiping6666/tvbox-top100/top100.json",
+      "plugin": false,
+      "checked": true
+    },
+    {
+      "url": "https://gitee.com/xiao72009/tvappconfig/raw/master/mirror/vod/found-wlongdan-tvbox-config-json.json",
+      "name": "发现：wlongdan/tvbox/config.json",
       "plugin": false,
       "checked": true
     },
@@ -201,30 +201,6 @@
       "checked": true
     },
     {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/thqPrivateRepo/tvbox-dc/main/mybox-pure.json",
-      "name": "发现：thqPrivateRepo/tvbox-dc/mybox-pure.json",
-      "plugin": false,
-      "checked": true
-    },
-    {
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/thqPrivateRepo/tvbox-dc/main/mybox-pure.json",
-      "name": "发现：thqPrivateRepo/tvbox-dc/mybox-pure.json",
-      "plugin": false,
-      "checked": true
-    },
-    {
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/thqPrivateRepo/tvbox-dc/main/mybox-pure.json",
-      "name": "发现：thqPrivateRepo/tvbox-dc/mybox-pure.json",
-      "plugin": false,
-      "checked": true
-    },
-    {
-      "url": "https://gh.llkk.cc/https://raw.githubusercontent.com/thqPrivateRepo/tvbox-dc/main/mybox-pure.json",
-      "name": "发现：thqPrivateRepo/tvbox-dc/mybox-pure.json",
-      "plugin": false,
-      "checked": true
-    },
-    {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/HowKongFish/tvbox-json/main/merged.json",
       "name": "发现：HowKongFish/tvbox-json/merged.json",
       "plugin": false,
@@ -249,26 +225,26 @@
       "checked": true
     },
     {
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/neilkingmax/tvbox-config/main/tvbox.json",
-      "name": "发现：neilkingmax/tvbox-config/tvbox.json",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/thqPrivateRepo/tvbox-dc/main/mybox-pure.json",
+      "name": "发现：thqPrivateRepo/tvbox-dc/mybox-pure.json",
       "plugin": false,
       "checked": true
     },
     {
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/neilkingmax/tvbox-config/main/tvbox.json",
-      "name": "发现：neilkingmax/tvbox-config/tvbox.json",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/thqPrivateRepo/tvbox-dc/main/mybox-pure.json",
+      "name": "发现：thqPrivateRepo/tvbox-dc/mybox-pure.json",
       "plugin": false,
       "checked": true
     },
     {
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/neilkingmax/tvbox-config/main/tvbox.json",
-      "name": "发现：neilkingmax/tvbox-config/tvbox.json",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/thqPrivateRepo/tvbox-dc/main/mybox-pure.json",
+      "name": "发现：thqPrivateRepo/tvbox-dc/mybox-pure.json",
       "plugin": false,
       "checked": true
     },
     {
-      "url": "https://gh.llkk.cc/https://raw.githubusercontent.com/neilkingmax/tvbox-config/main/tvbox.json",
-      "name": "发现：neilkingmax/tvbox-config/tvbox.json",
+      "url": "https://gh.llkk.cc/https://raw.githubusercontent.com/thqPrivateRepo/tvbox-dc/main/mybox-pure.json",
+      "name": "发现：thqPrivateRepo/tvbox-dc/mybox-pure.json",
       "plugin": false,
       "checked": true
     },
@@ -293,6 +269,30 @@
     {
       "url": "https://gh.llkk.cc/https://raw.githubusercontent.com/huangweiping6666/tvbox-top100/main/top100.json",
       "name": "发现：huangweiping6666/tvbox-top100/top100.json",
+      "plugin": false,
+      "checked": true
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/wlongdan/tvbox/main/config.json",
+      "name": "发现：wlongdan/tvbox/config.json",
+      "plugin": false,
+      "checked": true
+    },
+    {
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/wlongdan/tvbox/main/config.json",
+      "name": "发现：wlongdan/tvbox/config.json",
+      "plugin": false,
+      "checked": true
+    },
+    {
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/wlongdan/tvbox/main/config.json",
+      "name": "发现：wlongdan/tvbox/config.json",
+      "plugin": false,
+      "checked": true
+    },
+    {
+      "url": "https://gh.llkk.cc/https://raw.githubusercontent.com/wlongdan/tvbox/main/config.json",
+      "name": "发现：wlongdan/tvbox/config.json",
       "plugin": false,
       "checked": true
     },
@@ -357,7 +357,7 @@
       "checked": true
     },
     {
-      "url": "https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json",
+      "url": "https://raw.githubusercontent.com/liu673cn/box/main/m.json",
       "name": "liu673cn/box",
       "plugin": true,
       "checked": true
@@ -369,7 +369,7 @@
       "checked": true
     },
     {
-      "url": "https://raw.githubusercontent.com/liu673cn/box/main/m.json",
+      "url": "https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json",
       "name": "liu673cn/box",
       "plugin": true,
       "checked": true
@@ -429,24 +429,6 @@
       "checked": true
     },
     {
-      "url": "https://cdn.jsdelivr.net/gh/thqPrivateRepo/tvbox-dc@main/mybox-pure.json",
-      "name": "发现：thqPrivateRepo/tvbox-dc/mybox-pure.json",
-      "plugin": false,
-      "checked": true
-    },
-    {
-      "url": "https://fastly.jsdelivr.net/gh/thqPrivateRepo/tvbox-dc@main/mybox-pure.json",
-      "name": "发现：thqPrivateRepo/tvbox-dc/mybox-pure.json",
-      "plugin": false,
-      "checked": true
-    },
-    {
-      "url": "https://raw.githubusercontent.com/thqPrivateRepo/tvbox-dc/main/mybox-pure.json",
-      "name": "发现：thqPrivateRepo/tvbox-dc/mybox-pure.json",
-      "plugin": false,
-      "checked": true
-    },
-    {
       "url": "https://cdn.jsdelivr.net/gh/HowKongFish/tvbox-json@main/merged.json",
       "name": "发现：HowKongFish/tvbox-json/merged.json",
       "plugin": false,
@@ -465,20 +447,20 @@
       "checked": true
     },
     {
-      "url": "https://cdn.jsdelivr.net/gh/neilkingmax/tvbox-config@main/tvbox.json",
-      "name": "发现：neilkingmax/tvbox-config/tvbox.json",
+      "url": "https://cdn.jsdelivr.net/gh/thqPrivateRepo/tvbox-dc@main/mybox-pure.json",
+      "name": "发现：thqPrivateRepo/tvbox-dc/mybox-pure.json",
       "plugin": false,
       "checked": true
     },
     {
-      "url": "https://fastly.jsdelivr.net/gh/neilkingmax/tvbox-config@main/tvbox.json",
-      "name": "发现：neilkingmax/tvbox-config/tvbox.json",
+      "url": "https://fastly.jsdelivr.net/gh/thqPrivateRepo/tvbox-dc@main/mybox-pure.json",
+      "name": "发现：thqPrivateRepo/tvbox-dc/mybox-pure.json",
       "plugin": false,
       "checked": true
     },
     {
-      "url": "https://raw.githubusercontent.com/neilkingmax/tvbox-config/main/tvbox.json",
-      "name": "发现：neilkingmax/tvbox-config/tvbox.json",
+      "url": "https://raw.githubusercontent.com/thqPrivateRepo/tvbox-dc/main/mybox-pure.json",
+      "name": "发现：thqPrivateRepo/tvbox-dc/mybox-pure.json",
       "plugin": false,
       "checked": true
     },
@@ -497,6 +479,24 @@
     {
       "url": "https://raw.githubusercontent.com/huangweiping6666/tvbox-top100/main/top100.json",
       "name": "发现：huangweiping6666/tvbox-top100/top100.json",
+      "plugin": false,
+      "checked": true
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/wlongdan/tvbox@main/config.json",
+      "name": "发现：wlongdan/tvbox/config.json",
+      "plugin": false,
+      "checked": true
+    },
+    {
+      "url": "https://fastly.jsdelivr.net/gh/wlongdan/tvbox@main/config.json",
+      "name": "发现：wlongdan/tvbox/config.json",
+      "plugin": false,
+      "checked": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wlongdan/tvbox/main/config.json",
+      "name": "发现：wlongdan/tvbox/config.json",
       "plugin": false,
       "checked": true
     },
@@ -539,13 +539,13 @@
       "checked": true
     },
     {
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
       "name": "vbskycn 每日校验",
       "plugin": false,
       "checked": true
     },
     {
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
       "name": "vbskycn 每日校验",
       "plugin": false,
       "checked": true
@@ -563,13 +563,13 @@
       "checked": true
     },
     {
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/ssili126/tv/main/itvlist.txt",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/ssili126/tv/main/itvlist.txt",
       "name": "ssili126",
       "plugin": false,
       "checked": true
     },
     {
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/ssili126/tv/main/itvlist.txt",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/ssili126/tv/main/itvlist.txt",
       "name": "ssili126",
       "plugin": false,
       "checked": true
