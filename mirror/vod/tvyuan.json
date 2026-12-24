@@ -2,17 +2,17 @@
   "spider": "",
   "sites": [
     {
-      "key": "影视 • 360",
-      "name": "[883KB/s|1649ms|稳] 影视 • 360",
+      "key": "🦚360┃采集",
+      "name": "[451KB/s|1882ms|中] 🦚360┃采集",
       "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod/",
+      "api": "https://360zy.com/api.php/provide/vod?",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "三六零",
-      "name": "[879KB/s|1778ms|稳] 三六零",
+      "key": "360",
+      "name": "[445KB/s|1952ms|中] 360",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod",
       "searchable": 1,
@@ -20,17 +20,17 @@
       "filterable": 0
     },
     {
-      "key": "厂长┃二号",
-      "name": "[11327KB/s|3615ms|稳] 厂长┃二号",
+      "key": "影视 • 360",
+      "name": "[435KB/s|1793ms|中] 影视 • 360",
       "type": 1,
-      "api": "https://api.changzhang.tv/api.php/provide/vod/",
+      "api": "https://360zy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
       "key": "旺旺┃二号",
-      "name": "[7664KB/s|728ms|稳] 旺旺┃二号",
+      "name": "[15357KB/s|724ms|稳] 旺旺┃二号",
       "type": 1,
       "api": "https://api.wsyzy.net/api.php/provide/vod/",
       "searchable": 1,
@@ -38,8 +38,17 @@
       "filterable": 0
     },
     {
+      "key": "👖裤佬丨采集",
+      "name": "[14842KB/s|725ms|稳] 👖裤佬丨采集",
+      "type": 1,
+      "api": "https://api.wsyzy.net/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "美少女",
-      "name": "[7430KB/s|141ms|稳] 美少女",
+      "name": "[7288KB/s|181ms|稳] 美少女",
       "type": 0,
       "api": "https://www.msnii.com/api/xml.php",
       "searchable": 1,
@@ -47,46 +56,37 @@
       "filterable": 0
     },
     {
-      "key": "黄AV",
-      "name": "[6265KB/s|93ms|稳] 黄AV",
-      "type": 0,
-      "api": "https://www.pgxdy.com/api/xml.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "白嫖",
-      "name": "[5939KB/s|118ms|稳] 白嫖",
-      "type": 0,
-      "api": "https://www.kxgav.com/api/xml.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "*91麻豆",
-      "name": "[3028KB/s|303ms|稳] *91麻豆",
+      "key": "第一┃资源",
+      "name": "[3356KB/s|628ms|稳] 第一┃资源",
       "type": 1,
-      "api": "https://91md.me/api.php/provide/vod/",
+      "api": "https://caiji.diyizy.net/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "优质┃采集",
-      "name": "[2814KB/s|538ms|稳] 优质┃采集",
+      "key": "鸡坤 | 采集",
+      "name": "[2550KB/s|735ms|稳] 鸡坤 | 采集",
       "type": 1,
-      "api": "https://api.yyzy-tv.vip/inc/apijson.php",
+      "api": "https://jkunzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
       "key": "精品 | 采集",
-      "name": "[2548KB/s|282ms|稳] 精品 | 采集",
+      "name": "[2291KB/s|344ms|稳] 精品 | 采集",
       "type": 1,
       "api": "https://www.jingpinx.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "香奶儿",
+      "name": "[2164KB/s|215ms|稳] 香奶儿",
+      "type": 0,
+      "api": "https://www.gdlsp.com/api/xml.php",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
