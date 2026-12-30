@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-29T03:00:25Z",
+  "generated": "2026-12-30T01:22:16Z",
   "vod": [
     {
       "url": "https://gitee.com/xiao72009/tvappconfig/raw/master/mirror/vod/hkuc.json",
@@ -11,6 +11,12 @@
     {
       "url": "https://gitee.com/xiao72009/tvappconfig/raw/master/mirror/vod/tvyuan.json",
       "name": "25175/tvyuan 直连",
+      "plugin": false,
+      "checked": true
+    },
+    {
+      "url": "https://gitee.com/xiao72009/tvappconfig/raw/master/mirror/vod/found-anunnaki00-tvbox-sources-config-json.json",
+      "name": "发现：Anunnaki00/tvbox-sources/config.json",
       "plugin": false,
       "checked": true
     },
@@ -189,6 +195,30 @@
       "checked": true
     },
     {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Anunnaki00/tvbox-sources/main/config.json",
+      "name": "发现：Anunnaki00/tvbox-sources/config.json",
+      "plugin": false,
+      "checked": true
+    },
+    {
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/Anunnaki00/tvbox-sources/main/config.json",
+      "name": "发现：Anunnaki00/tvbox-sources/config.json",
+      "plugin": false,
+      "checked": true
+    },
+    {
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/Anunnaki00/tvbox-sources/main/config.json",
+      "name": "发现：Anunnaki00/tvbox-sources/config.json",
+      "plugin": false,
+      "checked": true
+    },
+    {
+      "url": "https://gh.llkk.cc/https://raw.githubusercontent.com/Anunnaki00/tvbox-sources/main/config.json",
+      "name": "发现：Anunnaki00/tvbox-sources/config.json",
+      "plugin": false,
+      "checked": true
+    },
+    {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/HowKongFish/tvbox-json/main/merged.json",
       "name": "发现：HowKongFish/tvbox-json/merged.json",
       "plugin": false,
@@ -261,12 +291,6 @@
       "checked": true
     },
     {
-      "url": "https://cdn.jsdelivr.net/gh/hkuc/tvbox-config@main/tv/0/anaer_meow.json",
-      "name": "hkuc 直连",
-      "plugin": false,
-      "checked": true
-    },
-    {
       "url": "https://raw.githubusercontent.com/hkuc/tvbox-config/main/tv/0/anaer_meow.json",
       "name": "hkuc 直连",
       "plugin": false,
@@ -279,13 +303,13 @@
       "checked": true
     },
     {
-      "url": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox.json",
-      "name": "25175/tvyuan 直连",
+      "url": "https://cdn.jsdelivr.net/gh/hkuc/tvbox-config@main/tv/0/anaer_meow.json",
+      "name": "hkuc 直连",
       "plugin": false,
       "checked": true
     },
     {
-      "url": "https://cdn.jsdelivr.net/gh/25175/tvyuan@master/tvbox.json",
+      "url": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox.json",
       "name": "25175/tvyuan 直连",
       "plugin": false,
       "checked": true
@@ -297,13 +321,19 @@
       "checked": true
     },
     {
-      "url": "https://raw.githubusercontent.com/liu673cn/box/main/m.json",
+      "url": "https://cdn.jsdelivr.net/gh/25175/tvyuan@master/tvbox.json",
+      "name": "25175/tvyuan 直连",
+      "plugin": false,
+      "checked": true
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json",
       "name": "liu673cn/box",
       "plugin": true,
       "checked": true
     },
     {
-      "url": "https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json",
+      "url": "https://raw.githubusercontent.com/liu673cn/box/main/m.json",
       "name": "liu673cn/box",
       "plugin": true,
       "checked": true
@@ -315,7 +345,7 @@
       "checked": true
     },
     {
-      "url": "https://fastly.jsdelivr.net/gh/qist/tvbox@master/jsm.json",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
       "name": "qist/tvbox",
       "plugin": true,
       "checked": true
@@ -327,7 +357,7 @@
       "checked": true
     },
     {
-      "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
+      "url": "https://fastly.jsdelivr.net/gh/qist/tvbox@master/jsm.json",
       "name": "qist/tvbox",
       "plugin": true,
       "checked": true
@@ -357,15 +387,33 @@
       "checked": true
     },
     {
+      "url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0827.json",
+      "name": "gaotianliuyun",
+      "plugin": true,
+      "checked": true
+    },
+    {
       "url": "https://fastly.jsdelivr.net/gh/gaotianliuyun/gao@master/0827.json",
       "name": "gaotianliuyun",
       "plugin": true,
       "checked": true
     },
     {
-      "url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0827.json",
-      "name": "gaotianliuyun",
-      "plugin": true,
+      "url": "https://cdn.jsdelivr.net/gh/Anunnaki00/tvbox-sources@main/config.json",
+      "name": "发现：Anunnaki00/tvbox-sources/config.json",
+      "plugin": false,
+      "checked": true
+    },
+    {
+      "url": "https://fastly.jsdelivr.net/gh/Anunnaki00/tvbox-sources@main/config.json",
+      "name": "发现：Anunnaki00/tvbox-sources/config.json",
+      "plugin": false,
+      "checked": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Anunnaki00/tvbox-sources/main/config.json",
+      "name": "发现：Anunnaki00/tvbox-sources/config.json",
+      "plugin": false,
       "checked": true
     },
     {
@@ -485,13 +533,13 @@
       "checked": true
     },
     {
-      "url": "https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.txt",
+      "url": "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
       "name": "vbskycn 每日校验",
       "plugin": false,
       "checked": true
     },
     {
-      "url": "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
+      "url": "https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.txt",
       "name": "vbskycn 每日校验",
       "plugin": false,
       "checked": true
@@ -503,12 +551,6 @@
       "checked": true
     },
     {
-      "url": "https://cdn.jsdelivr.net/gh/ssili126/tv@main/itvlist.txt",
-      "name": "ssili126",
-      "plugin": false,
-      "checked": true
-    },
-    {
       "url": "https://raw.githubusercontent.com/ssili126/tv/main/itvlist.txt",
       "name": "ssili126",
       "plugin": false,
@@ -516,6 +558,12 @@
     },
     {
       "url": "https://fastly.jsdelivr.net/gh/ssili126/tv@main/itvlist.txt",
+      "name": "ssili126",
+      "plugin": false,
+      "checked": true
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/ssili126/tv@main/itvlist.txt",
       "name": "ssili126",
       "plugin": false,
       "checked": true
