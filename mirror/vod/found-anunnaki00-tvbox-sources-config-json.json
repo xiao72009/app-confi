@@ -41,7 +41,7 @@
       "key": "cms_apiyutu_com_api_php_provide_vod",
       "name": "玉兔",
       "type": 1,
-      "api": "https://apiyutu.com/api.php/provide/vod/",
+      "api": "https://apiyutu.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -51,6 +51,33 @@
       "name": "155",
       "type": 1,
       "api": "https://155api.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cms_cj_lzcaiji_com_api_php_provide_vod",
+      "name": "🎬量子",
+      "type": 1,
+      "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cms_cj_lziapi_com_api_php_provide_vod",
+      "name": "🎬量子",
+      "type": 1,
+      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cms_cj_lziapi_com_api_php_provide_vod_from_lzm3u8",
+      "name": "量子資源",
+      "type": 1,
+      "api": "http://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -105,6 +132,24 @@
       "name": "🎬无尽",
       "type": 1,
       "api": "https://api.wujinapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cms_zuidazy_me_api_php_provide_vod",
+      "name": "最大",
+      "type": 1,
+      "api": "http://zuidazy.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cms_api_zuidapi_com_api_php_provide_vod",
+      "name": "🎬最大",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -326,6 +371,15 @@
       "filterable": 1
     },
     {
+      "key": "cms_caiji_dyttzyapi_com_api_php_provide_vod",
+      "name": "🎬电影天堂",
+      "type": 1,
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cms_jipinvip1_com_api_php_provide_vod",
       "name": "新极品",
       "type": 1,
@@ -398,6 +452,15 @@
       "filterable": 1
     },
     {
+      "key": "cms_api_apibdzy_com_api_php_provide_vod",
+      "name": "百度云",
+      "type": 1,
+      "api": "https://api.apibdzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cms_mujiziyuan00_com_api_php_provide_vod",
       "name": "母鸡",
       "type": 1,
@@ -443,33 +506,6 @@
       "filterable": 1
     },
     {
-      "key": "cms_zuidazy_me_api_php_provide_vod",
-      "name": "最大",
-      "type": 1,
-      "api": "http://zuidazy.me/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cms_api_apibdzy_com_api_php_provide_vod",
-      "name": "百度云",
-      "type": 1,
-      "api": "https://api.apibdzy.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cms_cj_lziapi_com_api_php_provide_vod_from_lzm3u8",
-      "name": "量子資源",
-      "type": 1,
-      "api": "http://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "cms_api_yzzy_api_com_inc_apijson_php",
       "name": "🎬优质",
       "type": 1,
@@ -492,42 +528,6 @@
       "name": "🎬暴风",
       "type": 1,
       "api": "https://bfzy2.tv/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cms_api_zuidapi_com_api_php_provide_vod",
-      "name": "🎬最大",
-      "type": 1,
-      "api": "https://api.zuidapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cms_caiji_dyttzyapi_com_api_php_provide_vod",
-      "name": "🎬电影天堂",
-      "type": 1,
-      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cms_cj_lzcaiji_com_api_php_provide_vod",
-      "name": "🎬量子",
-      "type": 1,
-      "api": "https://cj.lzcaiji.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cms_cj_lziapi_com_api_php_provide_vod",
-      "name": "🎬量子",
-      "type": 1,
-      "api": "https://cj.lziapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
